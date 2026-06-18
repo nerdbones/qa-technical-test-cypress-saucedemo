@@ -1,0 +1,25 @@
+{
+  "name": "teste-tecnico-cypress",
+  "version": "1.0.0",
+  "description": "Projeto de teste técnico utilizando Cypress para automação E2E do fluxo de compra no SauceDemo.",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "bash -o pipefail -c 'mkdir -p reports && cypress run --browser electron 2>&1 | tee reports/cypress-run.log'",
+    "cy:run:electron": "cypress run --browser electron",
+    "cy:run:no-video": "bash -o pipefail -c 'mkdir -p reports && cypress run --browser electron --config video=false 2>&1 | tee reports/cypress-run.log'"
+  },
+  "keywords": [
+    "qa",
+    "cypress",
+    "e2e",
+    "saucedemo",
+    "test-automation"
+  ],
+  "author": "Thiago David",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.17.0"
+  }
+}
